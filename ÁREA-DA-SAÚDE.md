@@ -51,3 +51,9 @@ Sobrecarga do sistema de saúde pública:
 Ampliar a participação do setor privado para aliviar a pressão sobre o sistema público.
 Implementar programas de prevenção para reduzir a demanda por serviços de saúde.
 
+
+| ID   |        descrição     |     Entrada        | Saída                       |  
+| ---  | ---------------------| -------------------| ----------------------------|
+| FR-01| Cadastro de Usuário  |Nome de Usuário     |O Sistema deve estar online  |
+| FR-02|Faça login pelo google|Senha               |Conta criada                 |
+
