@@ -56,4 +56,4 @@ Implementar programas de prevenção para reduzir a demanda por serviços de sa�
 | ---  | ---------------------| -------------------| ----------------------------|
 | FR-01| Cadastro de Usuário  |Nome de Usuário     |O Sistema deve estar online  |
 | FR-02|Faça login pelo google|Senha               |Conta criada                 |
-| FR-03|marcar consulta       | marcar data e hora |
+| FR-03|fazer uma queixa sobre| marcar data e hora |consulta marcada             |
