@@ -61,8 +61,8 @@ Implementar programas de prevenção para reduzir a demanda por serviços de sa�
 
 REQUISITOS NÃO FUNCIONAIS DO SISTEMA.
 
-|TIPO     |  DESCRIÇÃO  |
+|TIPO     |  DESCRIÇÃO  | 
 --------------------------------------
-|SEGURANÇA| AUTENTICAÇÃO, CRIPTOGRAFIA|
-
+|FR-01    | SEGURANÇA   | AUTENTICAÇÃO, CRIPTOGRAFIA|
+ 
 
